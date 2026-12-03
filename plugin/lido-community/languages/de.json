@@ -1,0 +1,89 @@
+{
+  "navigation": "Shopnavigation",
+  "language": "Sprache des Imports",
+  "setup": "Wähle die Sprache der Seiten und Beispielprodukte. Ein erneuter Import ergänzt fehlende Einträge und erhält deine Änderungen.",
+  "makehome": "Die importierte Startseite als Homepage dieser Website festlegen.",
+  "install": "Shop importieren",
+  "done": "Import abgeschlossen. Seiten und Produkte können jetzt bearbeitet werden.",
+  "open": "Startseite öffnen",
+  "forbidden": "Berechtigung fehlt.",
+  "collision": "Diese SKU gehört zu einem anderen Produkt. Prüfe sie vor dem nächsten Import.",
+  "browse": "Katalog öffnen",
+  "search": "Produkte suchen",
+  "all": "Gesamten Shop durchsuchen",
+  "noresults": "Auf dieser Seite gibt es keine passenden Produkte.",
+  "shop": "Alle Produkte im Shop",
+  "pages": {
+    "home": "Start",
+    "catalogue": "Katalog",
+    "guide": "Ratgeber",
+    "shipping": "Versand",
+    "payment": "Zahlung"
+  },
+  "headings": {
+    "home": "Start",
+    "catalogue": "Katalog",
+    "guide": "Ratgeber",
+    "shipping": "Versand",
+    "payment": "Zahlung"
+  },
+  "intro": {
+    "catalogue": "Suche nach Produktnamen oder einem Wort aus der Beschreibung.",
+    "shipping": "So funktioniert die Versandauswahl in diesem Shop.",
+    "payment": "Die für eine Bestellung verfügbaren Zahlungsarten werden an der Kasse angezeigt.",
+    "home": "Ein Sammlungskatalog mit Hinweisen zum Bestimmen, Beschreiben und Ordnen von Objekten.",
+    "guide": "So liest und vergleichst du Objektkarten."
+  },
+  "articles": {
+    "shipping": [
+      [
+        "Versandzone",
+        "Gib deine Adresse im Warenkorb oder an der Kasse ein. Methoden und Kosten richten sich nach der für diese Adresse hinterlegten Versandzone."
+      ],
+      [
+        "Abholung",
+        "Falls der Shop für deine Zone Abholung anbietet, kannst du sie in der Versandauswahl wählen."
+      ]
+    ],
+    "payment": [
+      [
+        "Bestellübersicht",
+        "Prüfe vor der Bestellung Artikel, Versandkosten und Gesamtbetrag an der Kasse."
+      ],
+      [
+        "Bestätigung",
+        "WooCommerce zeigt die Bestätigung mit einer Bestellnummer an, sobald die Bestellung angenommen wurde."
+      ]
+    ],
+    "guide": [
+      [
+        "Name und Kennung",
+        "Vergleiche Namen, Beschreibung und SKU. Mit einer eindeutigen SKU findest du denselben Artikel wieder."
+      ],
+      [
+        "Sammlungskarte",
+        "Erfasse Beobachtungsdatum, Maße und eigene Notizen in getrennten Feldern der Karte."
+      ]
+    ]
+  },
+  "products": [
+    {
+      "sku": "CARDS",
+      "price": "6.00",
+      "name": "Objektkarten A6",
+      "description": "Zehn leere Karten für Namen, Maße und Beobachtungen."
+    },
+    {
+      "sku": "BOX",
+      "price": "12.00",
+      "name": "Sammlungsbox",
+      "description": "Eine Box mit sechs Fächern für kleine Objekte."
+    },
+    {
+      "sku": "BOOK",
+      "price": "8.00",
+      "name": "Feldnotizbuch",
+      "description": "Ein kariertes Notizbuch für Skizzen und Messwerte."
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "navigation": "Nawigacja po sklepie",
+  "language": "Język importu",
+  "setup": "Wybierz język stron i przykładowych produktów. Ponowny import uzupełni brakujące elementy i zachowa Twoje poprawki.",
+  "makehome": "Ustaw utworzoną stronę startową jako stronę główną tej witryny.",
+  "install": "Importuj sklep",
+  "done": "Import zakończony. Możesz edytować strony i produkty.",
+  "open": "Otwórz stronę startową",
+  "forbidden": "Brak uprawnień.",
+  "collision": "Ten SKU należy do innego produktu. Sprawdź go przed ponowieniem importu.",
+  "browse": "Otwórz katalog",
+  "search": "Szukaj produktów",
+  "all": "Szukaj w całym sklepie",
+  "noresults": "Brak pasujących produktów na tej stronie.",
+  "shop": "Wszystkie produkty w sklepie",
+  "pages": {
+    "home": "Start",
+    "catalogue": "Katalog",
+    "guide": "Poradnik",
+    "shipping": "Dostawa",
+    "payment": "Płatności"
+  },
+  "headings": {
+    "home": "Start",
+    "catalogue": "Katalog",
+    "guide": "Poradnik",
+    "shipping": "Dostawa",
+    "payment": "Płatności"
+  },
+  "intro": {
+    "catalogue": "Wyszukaj produkty według nazwy lub słowa z opisu.",
+    "shipping": "Sprawdź, jak działa wybór dostawy w tym sklepie.",
+    "payment": "Formy płatności dostępne dla zamówienia pojawiają się w kasie.",
+    "home": "Katalog kolekcji z poradnikiem do rozpoznawania, opisywania i porządkowania okazów.",
+    "guide": "Jak czytać kartę okazu i porównywać wpisy."
+  },
+  "articles": {
+    "shipping": [
+      [
+        "Strefa dostawy",
+        "Wpisz adres w koszyku lub kasie. Dostępne metody i ich koszt zależą od ustawień strefy dla tego adresu."
+      ],
+      [
+        "Odbiór",
+        "Jeśli sklep oferuje odbiór osobisty dla Twojej strefy, wybierz go wśród metod dostawy."
+      ]
+    ],
+    "payment": [
+      [
+        "Podsumowanie zamówienia",
+        "Przed złożeniem zamówienia sprawdź pozycje, koszt dostawy i sumę w kasie."
+      ],
+      [
+        "Potwierdzenie",
+        "Po przyjęciu zamówienia WooCommerce wyświetli potwierdzenie z numerem zamówienia."
+      ]
+    ],
+    "guide": [
+      [
+        "Nazwa i identyfikator",
+        "Porównuj nazwę, opis i oznaczenie SKU. Unikalny SKU ułatwia ponowne znalezienie tego samego artykułu."
+      ],
+      [
+        "Karta kolekcji",
+        "Zapisz datę obserwacji, wymiary i własne notatki w osobnych polach karty."
+      ]
+    ]
+  },
+  "products": [
+    {
+      "sku": "CARDS",
+      "price": "6.00",
+      "name": "Karty kolekcjonerskie A6",
+      "description": "Dziesięć pustych kart na nazwę, wymiary i obserwacje."
+    },
+    {
+      "sku": "BOX",
+      "price": "12.00",
+      "name": "Pudełko na okazy",
+      "description": "Pudełko z sześcioma przegródkami na drobne elementy."
+    },
+    {
+      "sku": "BOOK",
+      "price": "8.00",
+      "name": "Notes terenowy",
+      "description": "Notes w kratkę na szkice i odczyty z pomiarów."
+    }
+  ]
+}

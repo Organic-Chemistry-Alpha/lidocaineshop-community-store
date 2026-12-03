@@ -1,0 +1,89 @@
+{
+  "navigation": "Store navigation",
+  "language": "Import language",
+  "setup": "Choose the language of the pages and sample products. Running the import again adds missing entries and preserves your edits.",
+  "makehome": "Use the imported landing page as this website’s homepage.",
+  "install": "Import store",
+  "done": "Import complete. You can now edit the pages and products.",
+  "open": "Open the storefront",
+  "forbidden": "Permission required.",
+  "collision": "This SKU belongs to another product. Review it before retrying the import.",
+  "browse": "Explore the catalogue",
+  "search": "Search products",
+  "all": "Search the entire shop",
+  "noresults": "No products on this page match your search.",
+  "shop": "All products in the shop",
+  "pages": {
+    "home": "Home",
+    "catalogue": "Catalogue",
+    "guide": "Field guide",
+    "shipping": "Shipping",
+    "payment": "Payment"
+  },
+  "headings": {
+    "home": "Home",
+    "catalogue": "Catalogue",
+    "guide": "Field guide",
+    "shipping": "Shipping",
+    "payment": "Payment"
+  },
+  "intro": {
+    "catalogue": "Find products by name or by a word in their description.",
+    "shipping": "How shipping choices work in this store.",
+    "payment": "The checkout displays the payment methods available for each order.",
+    "home": "A collection catalogue with a field guide to naming, describing and organising specimens.",
+    "guide": "How to read a specimen card and compare catalogue entries."
+  },
+  "articles": {
+    "shipping": [
+      [
+        "Shipping zone",
+        "Enter your address in the cart or checkout. Available methods and prices depend on the shipping zone configured for that address."
+      ],
+      [
+        "Collection",
+        "If the store offers local collection for your zone, you can select it alongside the shipping options."
+      ]
+    ],
+    "payment": [
+      [
+        "Order summary",
+        "Review the items, shipping and total in checkout before placing your order."
+      ],
+      [
+        "Confirmation",
+        "WooCommerce displays an order number on the confirmation page after the order is accepted."
+      ]
+    ],
+    "guide": [
+      [
+        "Name and identifier",
+        "Compare the name, description and SKU. A unique SKU helps you find the same item again."
+      ],
+      [
+        "Collection record",
+        "Record observation date, dimensions and notes in separate fields on the specimen card."
+      ]
+    ]
+  },
+  "products": [
+    {
+      "sku": "CARDS",
+      "price": "6.00",
+      "name": "A6 specimen cards",
+      "description": "Ten blank cards for names, dimensions and observations."
+    },
+    {
+      "sku": "BOX",
+      "price": "12.00",
+      "name": "Specimen box",
+      "description": "A six-compartment box for small collection items."
+    },
+    {
+      "sku": "BOOK",
+      "price": "8.00",
+      "name": "Field notebook",
+      "description": "A squared notebook for sketches and measurement records."
+    }
+  ]
+}
