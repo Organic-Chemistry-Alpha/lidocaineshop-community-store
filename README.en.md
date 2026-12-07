@@ -1,10 +1,24 @@
+[![Visit LidocaineShop](./lidocaineshop-banner.svg)](https://lidocaineshop.com/)
+
+[![Organic Chemistry Alpha Coin (OCAMOL) on Solana — open the project guide](./ocamol-banner.webp)](https://github.com/Organic-Chemistry-Alpha/ocamol-solana-guide)
+
+**OCAMOL guides (PDF)** · ⭐ [Polski](https://github.com/Organic-Chemistry-Alpha/lidocaineshop-community-store/releases/download/v1.1.0/OCAMOL-PL.pdf) · ⭐ [English](https://github.com/Organic-Chemistry-Alpha/lidocaineshop-community-store/releases/download/v1.1.0/OCAMOL-EN.pdf) · ⭐ [Deutsch](https://github.com/Organic-Chemistry-Alpha/lidocaineshop-community-store/releases/download/v1.1.0/OCAMOL-DE.pdf) · ⭐ [Українська](https://github.com/Organic-Chemistry-Alpha/lidocaineshop-community-store/releases/download/v1.1.0/OCAMOL-UK.pdf)
+
 # Lido Community Store
 
-[Polski](README.md) · [Deutsch](README.de.md) · [English](README.en.md)
+**Read this page in** · [Polski](README.md) · [English](README.en.md) · [Deutsch](README.de.md) · [Українська](README.uk.md)
+
+**[Download the free LidocaineShop 1.1.0 installer · ZIP 872.9 MB](https://github.com/Organic-Chemistry-Alpha/lidocaineshop-community-store/releases/download/v1.1.0/LidocaineShop-1.1.0.zip)** · [SHA-256 checksums](https://github.com/Organic-Chemistry-Alpha/lidocaineshop-community-store/releases/download/v1.1.0/SHA256SUMS.txt)
+
+The full catalogue includes 664 posts, 28 pages, a CAS number search, vacation mode and a store assistant. The science section includes videos and 86 sets of 2D, 3D and MEP illustrations.
+
+Extract the ZIP and open `ZACZNIJ-TUTAJ.md`. Start with a new WordPress site and an empty database. The Polish guide `Dokumentacja/Klucze-i-integracje-PL.md` explains how to set up your own API keys, email and payment services.
 
 A free catalogue storefront based on the work developed for **lidocaineshop.com**. It includes a searchable catalogue, a collection field guide and the original store’s vacation mode.
 
 This project is for people who cannot afford to commission their own website. You can download the code for free, adapt its design, run your own commercial store and redistribute your changes under the licence terms.
+
+[Support the project with a voluntary contribution](https://github.com/Organic-Chemistry-Alpha/store-installation-downloads#dobrowolne-wsparcie).
 
 ## Live demos and video walkthroughs
 
@@ -30,7 +44,7 @@ The full edition includes **133 WooCommerce products and 151 variations**. Searc
 **Video chapters**  
 0:00 home page · 0:06 search · 0:12 pump details · 0:18 basket · 0:23 catalogue of 22 instruments · 0:29 3D model · 0:34 MEP map.
 
-## Set up your own shop
+## Install the Community starter kit
 
 You need WordPress with permission to install plugins and themes. You can start on your own computer for free. A public shop usually needs hosting, a domain, HTTPS and your own payment configuration. Your payment provider may charge transaction fees. Tested with WordPress 7.1.5, WooCommerce 11.3.1, PHP 8.4 and MariaDB 11.8. [WooCommerce requirements](https://woocommerce.com/document/server-requirements/).
 
