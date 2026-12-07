@@ -1,3 +1,5 @@
+[![Przejdź do sklepu LidocaineShop](./lidocaineshop-banner.jpg)](https://lidocaineshop.com/)
+
 # Lido Community Store
 
 [Polski](README.md) · [Deutsch](README.de.md) · [English](README.en.md)
