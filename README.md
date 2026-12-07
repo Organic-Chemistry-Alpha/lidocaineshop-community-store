@@ -1,4 +1,4 @@
-[![Przejdź do sklepu LidocaineShop](./lidocaineshop-banner.jpg)](https://lidocaineshop.com/)
+[![Przejdź do sklepu LidocaineShop](./lidocaineshop-banner.svg)](https://lidocaineshop.com/)
 
 # Lido Community Store
 
