@@ -8,6 +8,8 @@
 
 **Język opisu** · [Polski](README.md) · [English](README.en.md) · [Deutsch](README.de.md) · [Українська](README.uk.md)
 
+> **[OCA Science Studio](https://lidocaineshop.com/sekcja-naukowa/?oca_lang=pl)** · Obróć cząsteczkę w 3D i porównaj ją z mapą potencjału elektrostatycznego. [Wesprzyj rozwój Studio na Patronite](https://patronite.pl/oca-science-studio). Wpłaty finansują bezpłatne narzędzia edukacyjne i weryfikację modeli.
+
 **[Pobierz bezpłatny instalator LidocaineShop 1.1.0 · ZIP 872,9 MB](https://github.com/Organic-Chemistry-Alpha/lidocaineshop-community-store/releases/download/v1.1.0/LidocaineShop-1.1.0.zip)** · [Sumy SHA-256](https://github.com/Organic-Chemistry-Alpha/lidocaineshop-community-store/releases/download/v1.1.0/SHA256SUMS.txt)
 
 Pełny katalog zawiera 664 wpisy i 28 stron, wyszukiwanie po numerze CAS, tryb wakacyjny i asystenta. W sekcji naukowej znajdziesz filmy oraz 86 zestawów ilustracji 2D, 3D i MEP.
